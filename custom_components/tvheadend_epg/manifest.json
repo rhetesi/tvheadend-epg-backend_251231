@@ -1,0 +1,9 @@
+{
+  "domain": "tvheadend_epg",
+  "name": "TVHeadend EPG",
+  "version": "0.1.0",
+  "documentation": "https://github.com/yourname/tvheadend-epg",
+  "requirements": [],
+  "config_flow": true,
+  "codeowners": ["@yourname"]
+}

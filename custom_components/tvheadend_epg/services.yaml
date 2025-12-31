@@ -1,0 +1,3 @@
+refresh_epg:
+  name: Refresh EPG
+  description: Force refresh of TVHeadend EPG
